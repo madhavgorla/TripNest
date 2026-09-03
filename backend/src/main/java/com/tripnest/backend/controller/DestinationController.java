@@ -1,0 +1,3 @@
+package com.tripnest.backend.controller;
+import com.tripnest.backend.entity.Destination; import com.tripnest.backend.repository.DestinationRepository; import org.springframework.web.bind.annotation.*; import java.util.List;
+@RestController @RequestMapping("/api/destinations") public class DestinationController { private final DestinationRepository repo; public DestinationController(DestinationRepository repo){this.repo=repo;} @GetMapping public List<Destination> all(){return repo.findAll();} @GetMapping("/{id}") public Destination one(@PathVariable Long id){return repo.findById(id).orElseThrow(()->new IllegalArgumentException("Destination not found"));} }

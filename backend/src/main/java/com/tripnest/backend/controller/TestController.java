@@ -1,0 +1,3 @@
+package com.tripnest.backend.controller;
+import org.springframework.web.bind.annotation.*;
+@RestController public class TestController { @GetMapping("/api/test/protected") public String protectedEndpoint(){return "JWT authentication successful!";} }

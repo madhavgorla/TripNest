@@ -1,0 +1,1 @@
+package com.tripnest.backend.repository; import com.tripnest.backend.entity.Activity; import org.springframework.data.jpa.repository.JpaRepository; public interface ActivityRepository extends JpaRepository<Activity,Long>{}

@@ -1,0 +1,1 @@
+package com.tripnest.backend.repository; import com.tripnest.backend.entity.Itinerary; import org.springframework.data.jpa.repository.JpaRepository; public interface ItineraryRepository extends JpaRepository<Itinerary,Long>{}
